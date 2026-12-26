@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Gita Quotes</title>
+<meta name="description" content="Wake up to a Gita quote, spoken aloud every morning. In English and Hindi.">
+<meta property="og:title" content="Daily Gita Quotes">
+<meta property="og:description" content="Wake up to a Gita quote, spoken aloud every morning. In English and Hindi.">
+<meta property="og:image" content="https://karmathinleychankapa999.github.io/daily-gita/preview.jpg">
+<meta property="og:url" content="https://karmathinleychankapa999.github.io/daily-gita/">
+<meta name="theme-color" content="#1D1946">
+<script>
+// The only two lines to change. Leave IPHONE empty until the app is on the App Store.
+var ANDROID = 'https://play.google.com/store/apps/details?id=com.karmachankapa.dailygita';
+var IPHONE = '';
+
+var ua = navigator.userAgent;
+var isIphone = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+var isAndroid = /Android/.test(ua);
+if (isAndroid) location.replace(ANDROID);
+else if (isIphone && IPHONE) location.replace(IPHONE);
+</script>
+<style>
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:24px;background:linear-gradient(#1D1946,#3B2350 70%,#6B3340);color:#FFF4DE;font:17px/1.55 -apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;text-align:center}
+main{max-width:360px}img{width:128px;height:128px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+h1{font:600 30px/1.25 Georgia,serif;margin:20px 0 6px}p{margin:0 0 18px;color:#E6D6DD}
+a{display:block;margin-top:12px;padding:13px 18px;border-radius:26px;background:#F0BD55;color:#38200A;font-weight:600;text-decoration:none}
+.soon{padding:14px;border-radius:16px;background:rgba(255,255,255,.1);color:#FFF4DE}
+</style></head><body><main>
+<img src="icon.jpg" alt="">
+<h1>Daily Gita Quotes</h1>
+<p>Wake up to a Gita quote, spoken aloud every morning.<br>हर सुबह एक गीता विचार सुनें।</p>
+<p class="soon" id="soon" hidden>The iPhone app is coming soon.<br>iPhone ऐप जल्द आ रहा है।</p>
+<a id="android">Get it on Google Play</a>
+<a id="iphone" hidden>Download on the App Store</a>
+</main><script>
+var a = document.getElementById('android'), i = document.getElementById('iphone');
+a.href = ANDROID; a.hidden = isIphone; if (isIphone) a.style.display = 'none';
+if (IPHONE) { i.href = IPHONE; i.hidden = false; } else { i.style.display = 'none'; document.getElementById('soon').hidden = !isIphone; }
+</script></body></html>
